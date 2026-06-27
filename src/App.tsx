@@ -16,6 +16,7 @@ import { PRODUCTS } from "./data";
 import { CartItem, Product, ColorOption } from "./types";
 import { motion, AnimatePresence } from "motion/react";
 import { Heart, Search, Sparkles } from "lucide-react";
+import { Analytics } from "@vercel/analytics/react";
 
 export default function App() {
   const [cart, setCart] = useState<CartItem[]>(() => {
@@ -375,6 +376,9 @@ export default function App() {
           />
         )}
       </AnimatePresence>
+      
+      {/* Vercel Web Analytics */}
+      <Analytics />
     </div>
   );
 }
