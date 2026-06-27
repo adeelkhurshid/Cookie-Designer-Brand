@@ -1,0 +1,6 @@
+{
+  "name": "COOKIE - Luxury Fashion House",
+  "description": "The official digital flagship of COOKIE® — an international luxury fashion house featuring premium apparel, leather goods, footwear, and accessories. Timeless craft. Modern luxury.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
